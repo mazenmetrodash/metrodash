@@ -1,7 +1,1 @@
-{
-  "v": 119,
-  "name": "6.87",
-  "f": "الوحوش الطايرة بقت تقف مكانها بدل ما تتراجع",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.87/1-MD687.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.87/2-MD687T.apk"
-}
+{"v": 120, "name": "6.88", "f": "الصواريخ بقت بتطلع في اتجاه الطايرة (يمين وشمال) مش لفوق على طول، وحلقة اعادة التحميل بقت اكبر واوضح", "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.88/1-MD688.apk", "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.88/2-MD688T.apk"}
