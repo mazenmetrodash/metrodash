@@ -1,7 +1,7 @@
 {
-  "v": 130,
-  "name": "6.98",
-  "f": "تصليحات وضع الطيارة: الطيارة بقت تتحرك يمين وشمال كمان مع الخمس مسارات، وزرار الضرب رجع ظاهر تحت على الشمال (٤ طلقات و٥ ثواني تعبئة)، ومفيش أي باور أب ولا درع ولا سكوتر ولا قدرة ولا حروف في وضع الطيارة.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.98/1-MD698.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.98/2-MD698T.apk"
+  "v": 131,
+  "name": "6.99",
+  "f": "وضع الطيارة اتشال خلاص من اللعبة: مش موجود في القائمة ولا في اللعب. القائمة رجعت المراحل وحر بس، وكل الأوضاع الأرضية زي ما هي.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.99/1-MD699.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.99/2-MD699T.apk"
 }
