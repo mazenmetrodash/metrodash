@@ -1,7 +1,7 @@
 {
-  "v": 141,
-  "name": "7.09",
-  "f": "مود الوحوش: أقصى سرعة بقت أقل 25% والبداية لسه أسرع 35%. الوحش الطائر في مستوى 81: لو خبطت فيه دمه ماينقصش ولا بيقف، بيرجع يضرب وضربك بس اللي بيأثر فيه. والباقي زي 7.08: جواهر من الوحوش ومن الأرض كل 30 ثانية، وزرار الضرب شغال.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.09/1-MD709.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.09/3-MD709-test.apk"
+  "v": 142,
+  "name": "7.10",
+  "f": "الوحش الطائر في مستوى 81: ضربته بقت أبطأ 25% (الفاصل بين الرميات بقى أطول والسم نفسه أبطأ 25%). باقي حاجاته زي ما هي، والباقي زي 7.09.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.10/1-MD710.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.10/2-MD710-test.apk"
 }
