@@ -1,7 +1,7 @@
 {
-  "v": 142,
-  "name": "7.10",
-  "f": "الوحش الطائر في مستوى 81: ضربته بقت أبطأ 25% (الفاصل بين الرميات بقى أطول والسم نفسه أبطأ 25%). باقي حاجاته زي ما هي، والباقي زي 7.09.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.10/1-MD710.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.10/2-MD710-test.apk"
+  "v": 143,
+  "name": "7.11",
+  "f": "العوائق قلت 20% من مستوى 83 وطالع (المسافة بين صفوف العوائق أطول بالربع). المراحل قبل 83 ومود الوحوش زي ما هم، والباقي زي 7.10.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.11/1-MD711.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.11/2-MD711-test.apk"
 }
