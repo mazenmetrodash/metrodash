@@ -1,7 +1,7 @@
 {
-  "v": 139,
-  "name": "7.07",
-  "f": "مود الوحوش: زرار الضرب رجع شغال زي المراحل العادية، والبداية بقت أسرع 35% في السرعة وعدد الوحوش. شيلنا شارة الليفل من فوق الشاشة الرئيسية، وشيلنا قائمة ليفلات السكور من شاشة المهام، وشيلنا كلمة LEVEL من فوق شاشة اللعب. مفيش عملات ولا هدايا في مود الوحوش زي ما هي.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.07/1-MD707.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.07/3-MD707-test.apk"
+  "v": 140,
+  "name": "7.08",
+  "f": "مود الوحوش: الجواهر بقت بتنزل من الوحوش زي المراحل العادية بنفس النسبة، وكمان كل 30 ثانية بتنزل من 1 لـ3 جواهر على الأرض تاخدها. العملات والهدايا والحروف وشوية الأدوات لسه مقفولة في المود ده. باقي الحاجات زي 7.07: زرار الضرب شغال، والبداية أسرع 35%.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.08/3-MD708.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.08/5-MD708-test.apk"
 }
