@@ -1,7 +1,7 @@
 {
-  "v": 135,
-  "name": "7.03",
-  "f": "وحش المرحلة 81 اللي بيرمي سم أخضر بقى واقف في نفس المكان على الشاشة ثابت تمامًا وهو بيرمي، وبينقل بين اليمين والشمال والنص.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.03/1-MD703.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.03/2-MD703-test.apk"
+  "v": 136,
+  "name": "7.04",
+  "f": "شاشة التحديث بقت بتجيب آخر إصدار من أكتر من مصدر، فالتحديث مش هيختفي تاني لو النسخة القديمة فضلت متخزنة.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.04/3-MD704.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.04/4-MD704-test.apk"
 }
