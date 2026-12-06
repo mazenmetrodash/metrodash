@@ -1,7 +1,7 @@
 {
-  "v": 137,
-  "name": "7.05",
-  "f": "وحش المرحلة 81 اللي بيرمي سم أخضر رجع لطريقة 6.88: بيقرب، يثبت شوية، وبعدها بيدخل في مدى سلاحك فتقدر تقتله. اتأكدت إن المسدس والليزر وقاذف القنابل كلهم بيقتلوه.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.05/1-MD705.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.05/2-MD705-test.apk"
+  "v": 138,
+  "name": "7.06",
+  "f": "مود الوحوش: بدل الوضع الحر. مفيش كوينز ولا أي حاجة تتجمع، وحوش بس. أول دقيقة نوع واحد، بعدها نوعين، وبعد 3 دقايق بيظهر الوحش الطاير. كل 30 ثانية الوحوش بتقوى 10% وبتنزل أكتر.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.06/1-MD706.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.06/2-MD706-test.apk"
 }
