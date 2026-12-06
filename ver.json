@@ -1,7 +1,7 @@
 {
-  "v": 129,
-  "name": "6.97",
-  "f": "وضع الطيارة الجديد: أربع خرائط، والطيارة ليها صحة 200. تلات مسارات فوق بعض والطيران بيتنقل بينهم خطوة واحدة فوق أو تحت. الوحوش بتيجي من المسارات ومن فوق ومن تحت، وبتتنقل برصاص المسدس. الصعوبة والوحوش بيزيدوا كل دقيقة من غير سقف، ومفيش عملات ولا أي حاجات تتلم وانتي طاير.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.97/2-MD697.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.97/4-MD697T.apk"
+  "v": 130,
+  "name": "6.98",
+  "f": "تصليحات وضع الطيارة: الطيارة بقت تتحرك يمين وشمال كمان مع الخمس مسارات، وزرار الضرب رجع ظاهر تحت على الشمال (٤ طلقات و٥ ثواني تعبئة)، ومفيش أي باور أب ولا درع ولا سكوتر ولا قدرة ولا حروف في وضع الطيارة.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.98/1-MD698.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.98/2-MD698T.apk"
 }
