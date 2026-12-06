@@ -1,7 +1,7 @@
 {
-  "v": 136,
-  "name": "7.04",
-  "f": "شاشة التحديث بقت بتجيب آخر إصدار من أكتر من مصدر، فالتحديث مش هيختفي تاني لو النسخة القديمة فضلت متخزنة.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.04/3-MD704.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.04/4-MD704-test.apk"
+  "v": 137,
+  "name": "7.05",
+  "f": "وحش المرحلة 81 اللي بيرمي سم أخضر رجع لطريقة 6.88: بيقرب، يثبت شوية، وبعدها بيدخل في مدى سلاحك فتقدر تقتله. اتأكدت إن المسدس والليزر وقاذف القنابل كلهم بيقتلوه.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.05/1-MD705.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.05/2-MD705-test.apk"
 }
