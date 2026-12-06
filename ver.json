@@ -1,7 +1,7 @@
 {
-  "v": 138,
-  "name": "7.06",
-  "f": "مود الوحوش: بدل الوضع الحر. مفيش كوينز ولا أي حاجة تتجمع، وحوش بس. أول دقيقة نوع واحد، بعدها نوعين، وبعد 3 دقايق بيظهر الوحش الطاير. كل 30 ثانية الوحوش بتقوى 10% وبتنزل أكتر.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.06/1-MD706.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.06/2-MD706-test.apk"
+  "v": 139,
+  "name": "7.07",
+  "f": "مود الوحوش: زرار الضرب رجع شغال زي المراحل العادية، والبداية بقت أسرع 35% في السرعة وعدد الوحوش. شيلنا شارة الليفل من فوق الشاشة الرئيسية، وشيلنا قائمة ليفلات السكور من شاشة المهام، وشيلنا كلمة LEVEL من فوق شاشة اللعب. مفيش عملات ولا هدايا في مود الوحوش زي ما هي.",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.07/1-MD707.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.07/3-MD707-test.apk"
 }
