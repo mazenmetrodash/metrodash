@@ -1,7 +1,7 @@
 {
-  "v": 124,
-  "name": "6.92",
-  "f": "وحوش الهوا الأربعة بقت متحركة بجد: الدبور والدرون والتنين والخُفاش، كل واحد بيضرب أجنحته وله ضربته وصوته",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.92/1-MD692.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.92/2-MD692T.apk"
+  "v": 125,
+  "name": "6.93",
+  "f": "إصلاح: اللعبة بقت مش هتطلب منك نفس التحديث كل مرة تفتحها، والوحوش الأربعة المتحركة زي ما هي",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.93/3-MD693.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v6.93/2-MD693T.apk"
 }
