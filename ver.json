@@ -1,7 +1,7 @@
 {
-  "v": 143,
-  "name": "7.11",
-  "f": "العوائق قلت 20% من مستوى 83 وطالع (المسافة بين صفوف العوائق أطول بالربع). المراحل قبل 83 ومود الوحوش زي ما هم، والباقي زي 7.10.",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.11/1-MD711.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.11/2-MD711-test.apk"
+  "v": 144,
+  "name": "7.12",
+  "f": "سلاح جديد: شوت جن (بامب أكشن)، بيطلع من الصندوق السحري بس بنسبة 1.5%\nكل ضربة 5 طلقات بتفرد قدامك، مجموعها 80 ضرر وبيزيد مع التطوير زي باقي الأسلحة\nالمدى نص مدى السلاح العادي ويزيد 5% مع كل تطوير، 4 طلقات وتحميل 6 ثواني، وطلقة كل ثانية\nنسبة العملات في الصندوق نزلت من 40% لـ 38.5% والباقي زي ما هو\nصوت شوت جن حقيقي",
+  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.12/1-MD712.apk",
+  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.12/2-MD712-test.apk"
 }
