@@ -1,7 +1,1 @@
-{
-  "v": 144,
-  "name": "7.12",
-  "f": "سلاح جديد: شوت جن (بامب أكشن)، بيطلع من الصندوق السحري بس بنسبة 1.5%\nكل ضربة 5 طلقات بتفرد قدامك، مجموعها 80 ضرر وبيزيد مع التطوير زي باقي الأسلحة\nالمدى نص مدى السلاح العادي ويزيد 5% مع كل تطوير، 4 طلقات وتحميل 6 ثواني، وطلقة كل ثانية\nنسبة العملات في الصندوق نزلت من 40% لـ 38.5% والباقي زي ما هو\nصوت شوت جن حقيقي",
-  "url": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.12/1-MD712.apk",
-  "turl": "https://github.com/mazenmetrodash/metrodash/releases/download/v7.12/2-MD712-test.apk"
-}
+{"v":145,"name":"7.13","f":"ليجند باس: تذاكر نجوم على الطريق، 100 تير، واستلام الجوائز. التير 100 قريباً.","url":"https://github.com/mazenmetrodash/metrodash/releases/download/v7.13/1-MD713.apk","turl":"https://github.com/mazenmetrodash/metrodash/releases/download/v7.13/2-MD713-test.apk"}
